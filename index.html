@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#080b14">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style"
+          content="black-translucent">
+    <title>LifeOS | Hunter System</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="icon" href="./icon.svg">
+    <link rel="apple-touch-icon" href="./icon.svg">
+</head>
+<body>
+
+<aside id="sidebar">
+    <div class="brand">
+        <div class="logo">L</div>
+        <div>
+            <strong>LIFEOS</strong>
+            <small>HUNTER SYSTEM 3.0</small>
+        </div>
+    </div>
+
+    <div class="nav-label">SYSTEM</div>
+
+    <nav id="navigation">
+        <button data-page="home">◈ Dashboard</button>
+        <button data-page="quests">⚔ Даалгавар</button>
+        <button data-page="skills">✧ Skill Tree</button>
+        <button data-page="boss">♜ Boss Fight</button>
+
+        <div class="nav-label">DEVELOPMENT</div>
+
+        <button data-page="fitness">◉ Fitness</button>
+        <button data-page="nutrition">◉ Хооллолт</button>
+        <button data-page="finance">₮ Санхүү</button>
+        <button data-page="english">A Англи хэл</button>
+        <button data-page="cyber">⌘ Cybersecurity</button>
+        <button data-page="appearance">✦ Appearance</button>
+        <button data-page="journal">▤ Тэмдэглэл</button>
+        <button data-page="goals">◎ Зорилго</button>
+
+        <div class="nav-label">MANAGEMENT</div>
+
+        <button data-page="shop">◇ Reward Shop</button>
+        <button data-page="analytics">▥ Analytics</button>
+        <button data-page="settings">⚙ Тохиргоо</button>
+    </nav>
+</aside>
+
+<main>
+    <header>
+        <div>
+            <small class="muted">PERSONAL DEVELOPMENT SYSTEM</small>
+            <h2 id="pageTitle">Dashboard</h2>
+        </div>
+        <div class="header-right">
+            <span id="headerCoin">0 C</span>
+            <span id="headerRank">E-RANK</span>
+        </div>
+    </header>
+
+    <div id="content"></div>
+</main>
+
+<nav class="mobile-nav">
+    <button data-page="home">◈<small>Home</small></button>
+    <button data-page="quests">⚔<small>Quest</small></button>
+    <button data-page="skills">✧<small>Skills</small></button>
+    <button data-page="analytics">▥<small>Stats</small></button>
+    <button id="menuButton">☰<small>Menu</small></button>
+</nav>
+
+<div id="toast"></div>
+
+<script src="./config.js"></script>
+<script src="./app.js"></script>
+<script type="module" src="./cloud.js"></script>
+
+<script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js")
+            .catch(console.error);
+    });
+}
+</script>
+
+</body>
+</html>
