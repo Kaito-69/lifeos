@@ -1,0 +1,22 @@
+
+{
+    "id": "./",
+    "name": "LifeOS — Hunter System",
+    "short_name": "LifeOS",
+    "description": "Personal development and Hunter progression system",
+    "lang": "mn",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "background_color": "#080b14",
+    "theme_color": "#080b14",
+    "icons": [
+        {
+            "src": "./icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
